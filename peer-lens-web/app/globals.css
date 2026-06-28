@@ -1,0 +1,21 @@
+/* Fonts first (must precede other rules). Mirrors the AceAnalytics stack:
+   Inter Tight (UI), Fraunces (italic accent phrase), JetBrains Mono (labels). */
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400;1,9..144,500&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap");
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+/* Prevent a light flash before the Cove (dark) tokens resolve. */
+html[data-direction="B"] {
+  background: #111111;
+}

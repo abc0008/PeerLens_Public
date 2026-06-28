@@ -1,0 +1,1440 @@
+{
+  "target_cert": "8728",
+  "as_of": "20260331",
+  "n_banks": 12,
+  "stats": [
+    {
+      "metric_key": "assets_$000",
+      "metric_label": "Total assets ($000)",
+      "target_value": 28023532.0,
+      "peer_min": 20473249.0,
+      "peer_median": 28626294.0,
+      "peer_max": 41663976.0,
+      "target_percentile_vs_peers": 45
+    },
+    {
+      "metric_key": "net_loans_$000",
+      "metric_label": "Net loans ($000)",
+      "target_value": 19621698.0,
+      "peer_min": 11411819.0,
+      "peer_median": 20158488.0,
+      "peer_max": 32495265.0,
+      "target_percentile_vs_peers": 45
+    },
+    {
+      "metric_key": "deposits_$000",
+      "metric_label": "Deposits ($000)",
+      "target_value": 24650471.0,
+      "peer_min": 16412033.0,
+      "peer_median": 22689088.0,
+      "peer_max": 33764925.0,
+      "target_percentile_vs_peers": 64
+    },
+    {
+      "metric_key": "equity_$000",
+      "metric_label": "Equity ($000)",
+      "target_value": 2317753.0,
+      "peer_min": 1837236.0,
+      "peer_median": 3873637.0,
+      "peer_max": 6156210.0,
+      "target_percentile_vs_peers": 9
+    },
+    {
+      "metric_key": "branches",
+      "metric_label": "Branches",
+      "target_value": 227.0,
+      "peer_min": 10.0,
+      "peer_median": 174.0,
+      "peer_max": 276.0,
+      "target_percentile_vs_peers": 64
+    },
+    {
+      "metric_key": "employees",
+      "metric_label": "Headcount (FTE)",
+      "target_value": 6081.0,
+      "peer_min": 1134.0,
+      "peer_median": 2642.0,
+      "peer_max": 4200.0,
+      "target_percentile_vs_peers": 100
+    },
+    {
+      "metric_key": "asset_growth_yoy_pct",
+      "metric_label": "Asset growth YoY %",
+      "target_value": 3.27,
+      "peer_min": -7.85,
+      "peer_median": 6.03,
+      "peer_max": 48.26,
+      "target_percentile_vs_peers": 27
+    },
+    {
+      "metric_key": "loan_growth_yoy_pct",
+      "metric_label": "Loan growth YoY %",
+      "target_value": 6.55,
+      "peer_min": -3.13,
+      "peer_median": 5.05,
+      "peer_max": 44.61,
+      "target_percentile_vs_peers": 64
+    },
+    {
+      "metric_key": "deposit_growth_yoy_pct",
+      "metric_label": "Deposit growth YoY %",
+      "target_value": 2.81,
+      "peer_min": -7.07,
+      "peer_median": 3.66,
+      "peer_max": 47.12,
+      "target_percentile_vs_peers": 36
+    },
+    {
+      "metric_key": "net_income_ytd_$000",
+      "metric_label": "Net income YTD ($000)",
+      "target_value": 37940.0,
+      "peer_min": 55001.0,
+      "peer_median": 93908.0,
+      "peer_max": 163364.0,
+      "target_percentile_vs_peers": 0
+    },
+    {
+      "metric_key": "roa_pct",
+      "metric_label": "ROA %",
+      "target_value": 0.54,
+      "peer_min": 0.79,
+      "peer_median": 1.4,
+      "peer_max": 2.18,
+      "target_percentile_vs_peers": 0
+    },
+    {
+      "metric_key": "roa_pretax_pct",
+      "metric_label": "Pre-tax ROA %",
+      "target_value": 0.72,
+      "peer_min": 0.97,
+      "peer_median": 1.75,
+      "peer_max": 2.81,
+      "target_percentile_vs_peers": 0
+    },
+    {
+      "metric_key": "roe_pct",
+      "metric_label": "ROE %",
+      "target_value": 6.58,
+      "peer_min": 6.86,
+      "peer_median": 10.64,
+      "peer_max": 21.79,
+      "target_percentile_vs_peers": 0
+    },
+    {
+      "metric_key": "nim_pct",
+      "metric_label": "NIM %",
+      "target_value": 4.0,
+      "peer_min": 2.94,
+      "peer_median": 3.9,
+      "peer_max": 6.53,
+      "target_percentile_vs_peers": 73
+    },
+    {
+      "metric_key": "earning_asset_yield_pct",
+      "metric_label": "Earning-asset yield %",
+      "target_value": 5.29,
+      "peer_min": 5.02,
+      "peer_median": 5.56,
+      "peer_max": 8.48,
+      "target_percentile_vs_peers": 27
+    },
+    {
+      "metric_key": "cost_of_funds_pct",
+      "metric_label": "Cost of funding earning assets %",
+      "target_value": 1.29,
+      "peer_min": 1.35,
+      "peer_median": 1.89,
+      "peer_max": 2.6,
+      "target_percentile_vs_peers": 0
+    },
+    {
+      "metric_key": "loan_yield_pct_approx",
+      "metric_label": "Loan yield % (approx)",
+      "target_value": 6.26,
+      "peer_min": 5.13,
+      "peer_median": 6.11,
+      "peer_max": 10.1,
+      "target_percentile_vs_peers": 64
+    },
+    {
+      "metric_key": "deposit_cost_pct_approx",
+      "metric_label": "Deposit cost % (approx)",
+      "target_value": 1.94,
+      "peer_min": 2.25,
+      "peer_median": 2.63,
+      "peer_max": 3.61,
+      "target_percentile_vs_peers": 0
+    },
+    {
+      "metric_key": "efficiency_pct",
+      "metric_label": "Efficiency ratio %",
+      "target_value": 83.24,
+      "peer_min": 39.35,
+      "peer_median": 47.6,
+      "peer_max": 63.99,
+      "target_percentile_vs_peers": 100
+    },
+    {
+      "metric_key": "ppnr_to_assets_pct",
+      "metric_label": "PPNR / avg assets %",
+      "target_value": 0.93,
+      "peer_min": 0.87,
+      "peer_median": 2.22,
+      "peer_max": 3.84,
+      "target_percentile_vs_peers": 9
+    },
+    {
+      "metric_key": "nie_to_assets_pct",
+      "metric_label": "Noninterest expense / avg assets %",
+      "target_value": 4.6,
+      "peer_min": 1.48,
+      "peer_median": 2.26,
+      "peer_max": 3.48,
+      "target_percentile_vs_peers": 100
+    },
+    {
+      "metric_key": "nir_$000",
+      "metric_label": "Noninterest income YTD ($000)",
+      "target_value": 131142.0,
+      "peer_min": 19133.0,
+      "peer_median": 43198.0,
+      "peer_max": 110154.0,
+      "target_percentile_vs_peers": 100
+    },
+    {
+      "metric_key": "nir_to_total_revenue_pct",
+      "metric_label": "NIR / total revenue %",
+      "target_value": 34.1,
+      "peer_min": 7.01,
+      "peer_median": 14.48,
+      "peer_max": 24.83,
+      "target_percentile_vs_peers": 100
+    },
+    {
+      "metric_key": "nir_to_assets_pct",
+      "metric_label": "NIR / avg assets %",
+      "target_value": 1.88,
+      "peer_min": 0.22,
+      "peer_median": 0.67,
+      "peer_max": 1.27,
+      "target_percentile_vs_peers": 100
+    },
+    {
+      "metric_key": "loans_to_deposits_pct",
+      "metric_label": "Loans / deposits %",
+      "target_value": 79.6,
+      "peer_min": 65.78,
+      "peer_median": 84.71,
+      "peer_max": 96.83,
+      "target_percentile_vs_peers": 18
+    },
+    {
+      "metric_key": "loans_to_assets_pct",
+      "metric_label": "Loans / assets %",
+      "target_value": 70.02,
+      "peer_min": 51.91,
+      "peer_median": 69.8,
+      "peer_max": 78.4,
+      "target_percentile_vs_peers": 55
+    },
+    {
+      "metric_key": "securities_to_assets_pct",
+      "metric_label": "Securities / assets %",
+      "target_value": 18.22,
+      "peer_min": 9.12,
+      "peer_median": 17.35,
+      "peer_max": 32.93,
+      "target_percentile_vs_peers": 64
+    },
+    {
+      "metric_key": "uninsured_deposits_pct",
+      "metric_label": "Uninsured deposits / deposits %",
+      "target_value": 26.69,
+      "peer_min": 30.5,
+      "peer_median": 41.19,
+      "peer_max": 52.92,
+      "target_percentile_vs_peers": 0
+    },
+    {
+      "metric_key": "commercial_loan_pct",
+      "metric_label": "C&I loans % of gross",
+      "target_value": 15.18,
+      "peer_min": 2.74,
+      "peer_median": 12.89,
+      "peer_max": 34.99,
+      "target_percentile_vs_peers": 73
+    },
+    {
+      "metric_key": "cre_loan_pct",
+      "metric_label": "CRE loans % of gross (supervisory)",
+      "target_value": 36.62,
+      "peer_min": 20.64,
+      "peer_median": 48.4,
+      "peer_max": 59.97,
+      "target_percentile_vs_peers": 27
+    },
+    {
+      "metric_key": "cre_to_capital_pct",
+      "metric_label": "CRE loans / total RBC capital %",
+      "target_value": 313.49,
+      "peer_min": 143.6,
+      "peer_median": 268.6,
+      "peer_max": 357.02,
+      "target_percentile_vs_peers": 73
+    },
+    {
+      "metric_key": "mortgage_loan_pct",
+      "metric_label": "1-4 family mortgage % of gross",
+      "target_value": 32.99,
+      "peer_min": 1.54,
+      "peer_median": 21.54,
+      "peer_max": 48.39,
+      "target_percentile_vs_peers": 91
+    },
+    {
+      "metric_key": "deposits_per_branch_$000",
+      "metric_label": "Deposits per branch ($000)",
+      "target_value": 108592.38,
+      "peer_min": 77663.48,
+      "peer_median": 127466.79,
+      "peer_max": 2911849.2,
+      "target_percentile_vs_peers": 36
+    },
+    {
+      "metric_key": "assets_per_employee_$000",
+      "metric_label": "Assets per employee ($000)",
+      "target_value": 4608.38,
+      "peer_min": 7016.19,
+      "peer_median": 10606.34,
+      "peer_max": 25243.65,
+      "target_percentile_vs_peers": 0
+    },
+    {
+      "metric_key": "npa_to_assets_pct",
+      "metric_label": "NPA / assets %",
+      "target_value": 0.67,
+      "peer_min": 0.26,
+      "peer_median": 0.57,
+      "peer_max": 1.35,
+      "target_percentile_vs_peers": 64
+    },
+    {
+      "metric_key": "nco_to_loans_pct",
+      "metric_label": "Net charge-offs / loans %",
+      "target_value": 0.9,
+      "peer_min": 0.45,
+      "peer_median": 0.77,
+      "peer_max": 1.95,
+      "target_percentile_vs_peers": 73
+    },
+    {
+      "metric_key": "allowance_to_loans_pct",
+      "metric_label": "Allowance / gross loans %",
+      "target_value": 1.09,
+      "peer_min": 0.86,
+      "peer_median": 1.46,
+      "peer_max": 3.92,
+      "target_percentile_vs_peers": 18
+    },
+    {
+      "metric_key": "cet1_pct",
+      "metric_label": "CET1 %",
+      "target_value": 11.54,
+      "peer_min": 10.45,
+      "peer_median": 12.89,
+      "peer_max": 15.12,
+      "target_percentile_vs_peers": 18
+    },
+    {
+      "metric_key": "tier1_rbc_pct",
+      "metric_label": "Tier 1 RBC %",
+      "target_value": 11.55,
+      "peer_min": 10.45,
+      "peer_median": 12.89,
+      "peer_max": 15.12,
+      "target_percentile_vs_peers": 18
+    },
+    {
+      "metric_key": "total_rbc_pct",
+      "metric_label": "Total RBC %",
+      "target_value": 12.59,
+      "peer_min": 11.37,
+      "peer_median": 14.13,
+      "peer_max": 16.37,
+      "target_percentile_vs_peers": 18
+    },
+    {
+      "metric_key": "leverage_pct",
+      "metric_label": "Leverage %",
+      "target_value": 9.08,
+      "peer_min": 6.49,
+      "peer_median": 10.47,
+      "peer_max": 13.77,
+      "target_percentile_vs_peers": 18
+    },
+    {
+      "metric_key": "equity_to_assets_pct",
+      "metric_label": "Equity / assets %",
+      "target_value": 8.27,
+      "peer_min": 8.97,
+      "peer_median": 12.98,
+      "peer_max": 17.47,
+      "target_percentile_vs_peers": 0
+    },
+    {
+      "metric_key": "tce_to_ta_pct",
+      "metric_label": "Tangible common equity / tangible assets %",
+      "target_value": 5.31,
+      "peer_min": 5.69,
+      "peer_median": 9.76,
+      "peer_max": 12.58,
+      "target_percentile_vs_peers": 0
+    },
+    {
+      "metric_key": "rotce_pct",
+      "metric_label": "Return on tangible common equity %",
+      "target_value": 11.39,
+      "peer_min": 9.12,
+      "peer_median": 15.42,
+      "peer_max": 27.58,
+      "target_percentile_vs_peers": 18
+    }
+  ],
+  "warnings": [],
+  "records": [
+    {
+      "cert": "8728",
+      "name": "ARVEST BANK",
+      "is_target": true,
+      "period": "20260331",
+      "values": {
+        "assets_$000": 28023532.0,
+        "net_loans_$000": 19621698.0,
+        "deposits_$000": 24650471.0,
+        "equity_$000": 2317753.0,
+        "branches": 227.0,
+        "employees": 6081.0,
+        "asset_growth_yoy_pct": 3.27,
+        "loan_growth_yoy_pct": 6.55,
+        "deposit_growth_yoy_pct": 2.81,
+        "net_income_ytd_$000": 37940.0,
+        "roa_pct": 0.54,
+        "roa_pretax_pct": 0.72,
+        "roe_pct": 6.58,
+        "nim_pct": 4.0,
+        "earning_asset_yield_pct": 5.29,
+        "cost_of_funds_pct": 1.29,
+        "loan_yield_pct_approx": 6.26,
+        "deposit_cost_pct_approx": 1.94,
+        "efficiency_pct": 83.24,
+        "ppnr_to_assets_pct": 0.93,
+        "nie_to_assets_pct": 4.6,
+        "nir_$000": 131142.0,
+        "nir_to_total_revenue_pct": 34.1,
+        "nir_to_assets_pct": 1.88,
+        "loans_to_deposits_pct": 79.6,
+        "loans_to_assets_pct": 70.02,
+        "securities_to_assets_pct": 18.22,
+        "uninsured_deposits_pct": 26.69,
+        "commercial_loan_pct": 15.18,
+        "cre_loan_pct": 36.62,
+        "cre_to_capital_pct": 313.49,
+        "mortgage_loan_pct": 32.99,
+        "deposits_per_branch_$000": 108592.38,
+        "assets_per_employee_$000": 4608.38,
+        "npa_to_assets_pct": 0.67,
+        "nco_to_loans_pct": 0.9,
+        "allowance_to_loans_pct": 1.09,
+        "cet1_pct": 11.54,
+        "tier1_rbc_pct": 11.55,
+        "total_rbc_pct": 12.59,
+        "leverage_pct": 9.08,
+        "equity_to_assets_pct": 8.27,
+        "tce_to_ta_pct": 5.31,
+        "rotce_pct": 11.39
+      }
+    },
+    {
+      "cert": "12437",
+      "name": "RENASANT BANK",
+      "is_target": false,
+      "period": "20260331",
+      "values": {
+        "assets_$000": 27090994.0,
+        "net_loans_$000": 18910366.0,
+        "deposits_$000": 22324890.0,
+        "equity_$000": 4101456.0,
+        "branches": 274.0,
+        "employees": 2954.0,
+        "asset_growth_yoy_pct": 48.26,
+        "loan_growth_yoy_pct": 44.61,
+        "deposit_growth_yoy_pct": 47.12,
+        "net_income_ytd_$000": 93908.0,
+        "roa_pct": 1.4,
+        "roa_pretax_pct": 1.75,
+        "roe_pct": 9.22,
+        "nim_pct": 3.95,
+        "earning_asset_yield_pct": 5.78,
+        "cost_of_funds_pct": 1.83,
+        "loan_yield_pct_approx": 7.32,
+        "deposit_cost_pct_approx": 2.54,
+        "efficiency_pct": 51.76,
+        "ppnr_to_assets_pct": 2.22,
+        "nie_to_assets_pct": 2.26,
+        "nir_$000": 46682.0,
+        "nir_to_total_revenue_pct": 16.76,
+        "nir_to_assets_pct": 0.69,
+        "loans_to_deposits_pct": 84.71,
+        "loans_to_assets_pct": 69.8,
+        "securities_to_assets_pct": 14.09,
+        "uninsured_deposits_pct": 45.88,
+        "commercial_loan_pct": 12.89,
+        "cre_loan_pct": 58.77,
+        "cre_to_capital_pct": 275.2,
+        "mortgage_loan_pct": 25.07,
+        "deposits_per_branch_$000": 81477.7,
+        "assets_per_employee_$000": 9170.95,
+        "npa_to_assets_pct": 0.79,
+        "nco_to_loans_pct": 1.04,
+        "allowance_to_loans_pct": 1.54,
+        "cet1_pct": 12.32,
+        "tier1_rbc_pct": 12.32,
+        "total_rbc_pct": 13.57,
+        "leverage_pct": 10.47,
+        "equity_to_assets_pct": 15.14,
+        "tce_to_ta_pct": 9.76,
+        "rotce_pct": 18.08
+      }
+    },
+    {
+      "cert": "3890",
+      "name": "SIMMONS BANK",
+      "is_target": false,
+      "period": "20260331",
+      "values": {
+        "assets_$000": 24649062.0,
+        "net_loans_$000": 17717287.0,
+        "deposits_$000": 20406548.0,
+        "equity_$000": 3200157.0,
+        "branches": 231.0,
+        "employees": 2904.0,
+        "asset_growth_yoy_pct": -7.85,
+        "loan_growth_yoy_pct": 4.94,
+        "deposit_growth_yoy_pct": -7.07,
+        "net_income_ytd_$000": 76307.0,
+        "roa_pct": 1.24,
+        "roa_pretax_pct": 1.56,
+        "roe_pct": 9.54,
+        "nim_pct": 3.85,
+        "earning_asset_yield_pct": 5.74,
+        "cost_of_funds_pct": 1.89,
+        "loan_yield_pct_approx": 6.11,
+        "deposit_cost_pct_approx": 2.5,
+        "efficiency_pct": 54.76,
+        "ppnr_to_assets_pct": 1.72,
+        "nie_to_assets_pct": 2.29,
+        "nir_$000": 48452.0,
+        "nir_to_total_revenue_pct": 19.31,
+        "nir_to_assets_pct": 0.79,
+        "loans_to_deposits_pct": 86.82,
+        "loans_to_assets_pct": 71.88,
+        "securities_to_assets_pct": 12.87,
+        "uninsured_deposits_pct": 36.19,
+        "commercial_loan_pct": 12.01,
+        "cre_loan_pct": 59.97,
+        "cre_to_capital_pct": 336.3,
+        "mortgage_loan_pct": 14.38,
+        "deposits_per_branch_$000": 88340.03,
+        "assets_per_employee_$000": 8487.97,
+        "npa_to_assets_pct": 0.63,
+        "nco_to_loans_pct": 0.79,
+        "allowance_to_loans_pct": 1.28,
+        "cet1_pct": 10.45,
+        "tier1_rbc_pct": 10.45,
+        "total_rbc_pct": 11.69,
+        "leverage_pct": 9.15,
+        "equity_to_assets_pct": 12.98,
+        "tce_to_ta_pct": 7.74,
+        "rotce_pct": 15.42
+      }
+    },
+    {
+      "cert": "11241",
+      "name": "CENTENNIAL BANK",
+      "is_target": false,
+      "period": "20260331",
+      "values": {
+        "assets_$000": 23028965.0,
+        "net_loans_$000": 15243918.0,
+        "deposits_$000": 18173254.0,
+        "equity_$000": 4022556.0,
+        "branches": 234.0,
+        "employees": 2570.0,
+        "asset_growth_yoy_pct": 0.48,
+        "loan_growth_yoy_pct": 3.94,
+        "deposit_growth_yoy_pct": 0.42,
+        "net_income_ytd_$000": 124669.0,
+        "roa_pct": 2.18,
+        "roa_pretax_pct": 2.81,
+        "roe_pct": 12.44,
+        "nim_pct": 4.56,
+        "earning_asset_yield_pct": 6.26,
+        "cost_of_funds_pct": 1.7,
+        "loan_yield_pct_approx": 7.17,
+        "deposit_cost_pct_approx": 2.47,
+        "efficiency_pct": 39.7,
+        "ppnr_to_assets_pct": 2.76,
+        "nie_to_assets_pct": 1.88,
+        "nir_$000": 38577.0,
+        "nir_to_total_revenue_pct": 14.48,
+        "nir_to_assets_pct": 0.67,
+        "loans_to_deposits_pct": 83.88,
+        "loans_to_assets_pct": 66.19,
+        "securities_to_assets_pct": 17.63,
+        "uninsured_deposits_pct": 48.93,
+        "commercial_loan_pct": 13.59,
+        "cre_loan_pct": 59.26,
+        "cre_to_capital_pct": 228.96,
+        "mortgage_loan_pct": 13.51,
+        "deposits_per_branch_$000": 77663.48,
+        "assets_per_employee_$000": 8960.69,
+        "npa_to_assets_pct": 0.57,
+        "nco_to_loans_pct": 0.58,
+        "allowance_to_loans_pct": 1.92,
+        "cet1_pct": 15.12,
+        "tier1_rbc_pct": 15.12,
+        "total_rbc_pct": 16.37,
+        "leverage_pct": 12.88,
+        "equity_to_assets_pct": 17.47,
+        "tce_to_ta_pct": 12.01,
+        "rotce_pct": 19.9
+      }
+    },
+    {
+      "cert": "20504",
+      "name": "AMERIS BANK",
+      "is_target": false,
+      "period": "20260331",
+      "values": {
+        "assets_$000": 28021961.0,
+        "net_loans_$000": 21969927.0,
+        "deposits_$000": 22689088.0,
+        "equity_$000": 4049054.0,
+        "branches": 178.0,
+        "employees": 2642.0,
+        "asset_growth_yoy_pct": 6.03,
+        "loan_growth_yoy_pct": 5.05,
+        "deposit_growth_yoy_pct": 3.06,
+        "net_income_ytd_$000": 113673.0,
+        "roa_pct": 1.64,
+        "roa_pretax_pct": 2.13,
+        "roe_pct": 11.2,
+        "nim_pct": 3.9,
+        "earning_asset_yield_pct": 5.56,
+        "cost_of_funds_pct": 1.65,
+        "loan_yield_pct_approx": 5.75,
+        "deposit_cost_pct_approx": 2.63,
+        "efficiency_pct": 47.15,
+        "ppnr_to_assets_pct": 2.42,
+        "nie_to_assets_pct": 2.2,
+        "nir_$000": 69977.0,
+        "nir_to_total_revenue_pct": 22.06,
+        "nir_to_assets_pct": 1.01,
+        "loans_to_deposits_pct": 96.83,
+        "loans_to_assets_pct": 78.4,
+        "securities_to_assets_pct": 9.12,
+        "uninsured_deposits_pct": 46.53,
+        "commercial_loan_pct": 16.99,
+        "cre_loan_pct": 48.4,
+        "cre_to_capital_pct": 266.87,
+        "mortgage_loan_pct": 21.54,
+        "deposits_per_branch_$000": 127466.79,
+        "assets_per_employee_$000": 10606.34,
+        "npa_to_assets_pct": 0.46,
+        "nco_to_loans_pct": 0.57,
+        "allowance_to_loans_pct": 1.59,
+        "cet1_pct": 13.15,
+        "tier1_rbc_pct": 13.15,
+        "total_rbc_pct": 14.4,
+        "leverage_pct": 11.52,
+        "equity_to_assets_pct": 14.45,
+        "tce_to_ta_pct": 10.87,
+        "rotce_pct": 15.98
+      }
+    },
+    {
+      "cert": "20234",
+      "name": "CITY NB OF FLORIDA",
+      "is_target": false,
+      "period": "20260331",
+      "values": {
+        "assets_$000": 28626294.0,
+        "net_loans_$000": 20158488.0,
+        "deposits_$000": 22071798.0,
+        "equity_$000": 2990876.0,
+        "branches": 31.0,
+        "employees": 1134.0,
+        "asset_growth_yoy_pct": 5.34,
+        "loan_growth_yoy_pct": 7.55,
+        "deposit_growth_yoy_pct": 0.48,
+        "net_income_ytd_$000": 84122.0,
+        "roa_pct": 1.19,
+        "roa_pretax_pct": 1.59,
+        "roe_pct": 11.41,
+        "nim_pct": 2.94,
+        "earning_asset_yield_pct": 5.19,
+        "cost_of_funds_pct": 2.25,
+        "loan_yield_pct_approx": 5.9,
+        "deposit_cost_pct_approx": 3.61,
+        "efficiency_pct": 44.24,
+        "ppnr_to_assets_pct": 1.75,
+        "nie_to_assets_pct": 1.48,
+        "nir_$000": 29723.0,
+        "nir_to_total_revenue_pct": 13.1,
+        "nir_to_assets_pct": 0.42,
+        "loans_to_deposits_pct": 91.33,
+        "loans_to_assets_pct": 70.42,
+        "securities_to_assets_pct": 21.8,
+        "uninsured_deposits_pct": 51.49,
+        "commercial_loan_pct": 14.33,
+        "cre_loan_pct": 52.39,
+        "cre_to_capital_pct": 357.02,
+        "mortgage_loan_pct": 21.91,
+        "deposits_per_branch_$000": 711993.48,
+        "assets_per_employee_$000": 25243.65,
+        "npa_to_assets_pct": 0.79,
+        "nco_to_loans_pct": 0.86,
+        "allowance_to_loans_pct": 1.1,
+        "cet1_pct": 14.39,
+        "tier1_rbc_pct": 14.39,
+        "total_rbc_pct": 15.48,
+        "leverage_pct": 11.22,
+        "equity_to_assets_pct": 10.45,
+        "tce_to_ta_pct": 10.25,
+        "rotce_pct": 12.32
+      }
+    },
+    {
+      "cert": "12633",
+      "name": "CENTRAL TRUST BANK",
+      "is_target": false,
+      "period": "20260331",
+      "values": {
+        "assets_$000": 20473249.0,
+        "net_loans_$000": 11411819.0,
+        "deposits_$000": 16412033.0,
+        "equity_$000": 1837236.0,
+        "branches": 174.0,
+        "employees": 2918.0,
+        "asset_growth_yoy_pct": 4.72,
+        "loan_growth_yoy_pct": 0.43,
+        "deposit_growth_yoy_pct": 6.03,
+        "net_income_ytd_$000": 101101.0,
+        "roa_pct": 1.96,
+        "roa_pretax_pct": 2.54,
+        "roe_pct": 21.79,
+        "nim_pct": 3.96,
+        "earning_asset_yield_pct": 5.31,
+        "cost_of_funds_pct": 1.35,
+        "loan_yield_pct_approx": 6.11,
+        "deposit_cost_pct_approx": 2.43,
+        "efficiency_pct": 47.34,
+        "ppnr_to_assets_pct": 2.68,
+        "nie_to_assets_pct": 2.36,
+        "nir_$000": 63545.0,
+        "nir_to_total_revenue_pct": 24.83,
+        "nir_to_assets_pct": 1.23,
+        "loans_to_deposits_pct": 69.53,
+        "loans_to_assets_pct": 55.74,
+        "securities_to_assets_pct": 32.93,
+        "uninsured_deposits_pct": 38.73,
+        "commercial_loan_pct": 10.12,
+        "cre_loan_pct": 46.83,
+        "cre_to_capital_pct": 294.73,
+        "mortgage_loan_pct": 30.32,
+        "deposits_per_branch_$000": 94322.03,
+        "assets_per_employee_$000": 7016.19,
+        "npa_to_assets_pct": 0.26,
+        "nco_to_loans_pct": 0.45,
+        "allowance_to_loans_pct": 1.3,
+        "cet1_pct": 12.92,
+        "tier1_rbc_pct": 12.92,
+        "total_rbc_pct": 14.13,
+        "leverage_pct": 7.89,
+        "equity_to_assets_pct": 8.97,
+        "tce_to_ta_pct": 7.25,
+        "rotce_pct": 27.58
+      }
+    },
+    {
+      "cert": "110",
+      "name": "BANK OZK",
+      "is_target": false,
+      "period": "20260331",
+      "values": {
+        "assets_$000": 41663976.0,
+        "net_loans_$000": 32495265.0,
+        "deposits_$000": 33764925.0,
+        "equity_$000": 6156210.0,
+        "branches": 276.0,
+        "employees": 3351.0,
+        "asset_growth_yoy_pct": 6.38,
+        "loan_growth_yoy_pct": 6.0,
+        "deposit_growth_yoy_pct": 5.76,
+        "net_income_ytd_$000": 163364.0,
+        "roa_pct": 1.59,
+        "roa_pretax_pct": 2.05,
+        "roe_pct": 10.64,
+        "nim_pct": 4.11,
+        "earning_asset_yield_pct": 6.71,
+        "cost_of_funds_pct": 2.6,
+        "loan_yield_pct_approx": 7.22,
+        "deposit_cost_pct_approx": 3.26,
+        "efficiency_pct": 39.35,
+        "ppnr_to_assets_pct": 2.51,
+        "nie_to_assets_pct": 1.6,
+        "nir_$000": 32531.0,
+        "nir_to_total_revenue_pct": 7.78,
+        "nir_to_assets_pct": 0.32,
+        "loans_to_deposits_pct": 96.24,
+        "loans_to_assets_pct": 77.99,
+        "securities_to_assets_pct": 9.23,
+        "uninsured_deposits_pct": 33.1,
+        "commercial_loan_pct": 11.58,
+        "cre_loan_pct": 59.75,
+        "cre_to_capital_pct": 320.02,
+        "mortgage_loan_pct": 4.97,
+        "deposits_per_branch_$000": 122336.68,
+        "assets_per_employee_$000": 12433.3,
+        "npa_to_assets_pct": 1.07,
+        "nco_to_loans_pct": 0.9,
+        "allowance_to_loans_pct": 1.46,
+        "cet1_pct": 11.6,
+        "tier1_rbc_pct": 12.35,
+        "total_rbc_pct": 14.63,
+        "leverage_pct": 13.77,
+        "equity_to_assets_pct": 14.78,
+        "tce_to_ta_pct": 12.58,
+        "rotce_pct": 13.08
+      }
+    },
+    {
+      "cert": "34383",
+      "name": "TEXAS CAPITAL BANK",
+      "is_target": false,
+      "period": "20260331",
+      "values": {
+        "assets_$000": 33205747.0,
+        "net_loans_$000": 24930554.0,
+        "deposits_$000": 29118492.0,
+        "equity_$000": 3623133.0,
+        "branches": 10.0,
+        "employees": 1758.0,
+        "asset_growth_yoy_pct": 6.76,
+        "loan_growth_yoy_pct": 12.61,
+        "deposit_growth_yoy_pct": 9.63,
+        "net_income_ytd_$000": 77480.0,
+        "roa_pct": 0.96,
+        "roa_pretax_pct": 1.23,
+        "roe_pct": 8.63,
+        "nim_pct": 3.35,
+        "earning_asset_yield_pct": 5.36,
+        "cost_of_funds_pct": 2.01,
+        "loan_yield_pct_approx": 5.78,
+        "deposit_cost_pct_approx": 3.0,
+        "efficiency_pct": 61.87,
+        "ppnr_to_assets_pct": 1.45,
+        "nie_to_assets_pct": 2.34,
+        "nir_$000": 43198.0,
+        "nir_to_total_revenue_pct": 14.18,
+        "nir_to_assets_pct": 0.54,
+        "loans_to_deposits_pct": 85.62,
+        "loans_to_assets_pct": 75.08,
+        "securities_to_assets_pct": 14.01,
+        "uninsured_deposits_pct": 41.19,
+        "commercial_loan_pct": 34.99,
+        "cre_loan_pct": 20.64,
+        "cre_to_capital_pct": 143.6,
+        "mortgage_loan_pct": 1.54,
+        "deposits_per_branch_$000": 2911849.2,
+        "assets_per_employee_$000": 18888.37,
+        "npa_to_assets_pct": 0.56,
+        "nco_to_loans_pct": 0.73,
+        "allowance_to_loans_pct": 1.07,
+        "cet1_pct": 13.18,
+        "tier1_rbc_pct": 13.18,
+        "total_rbc_pct": 14.35,
+        "leverage_pct": 11.91,
+        "equity_to_assets_pct": 10.91,
+        "tce_to_ta_pct": 10.91,
+        "rotce_pct": 9.12
+      }
+    },
+    {
+      "cert": "5452",
+      "name": "FIRST NATIONAL BANK OF OMAHA",
+      "is_target": false,
+      "period": "20260331",
+      "values": {
+        "assets_$000": 34725218.0,
+        "net_loans_$000": 23638397.0,
+        "deposits_$000": 28560248.0,
+        "equity_$000": 3873637.0,
+        "branches": 141.0,
+        "employees": 4200.0,
+        "asset_growth_yoy_pct": 9.23,
+        "loan_growth_yoy_pct": 8.8,
+        "deposit_growth_yoy_pct": 9.22,
+        "net_income_ytd_$000": 148345.0,
+        "roa_pct": 1.71,
+        "roa_pretax_pct": 2.23,
+        "roe_pct": 15.57,
+        "nim_pct": 6.53,
+        "earning_asset_yield_pct": 8.48,
+        "cost_of_funds_pct": 1.94,
+        "loan_yield_pct_approx": 10.1,
+        "deposit_cost_pct_approx": 2.87,
+        "efficiency_pct": 47.6,
+        "ppnr_to_assets_pct": 3.84,
+        "nie_to_assets_pct": 3.48,
+        "nir_$000": 110154.0,
+        "nir_to_total_revenue_pct": 17.75,
+        "nir_to_assets_pct": 1.27,
+        "loans_to_deposits_pct": 82.77,
+        "loans_to_assets_pct": 68.07,
+        "securities_to_assets_pct": 17.35,
+        "uninsured_deposits_pct": 33.62,
+        "commercial_loan_pct": 10.37,
+        "cre_loan_pct": 26.08,
+        "cre_to_capital_pct": 165.61,
+        "mortgage_loan_pct": 8.51,
+        "deposits_per_branch_$000": 202554.95,
+        "assets_per_employee_$000": 8267.91,
+        "npa_to_assets_pct": 0.56,
+        "nco_to_loans_pct": 0.77,
+        "allowance_to_loans_pct": 3.92,
+        "cet1_pct": 11.99,
+        "tier1_rbc_pct": 11.99,
+        "total_rbc_pct": 13.27,
+        "leverage_pct": 10.41,
+        "equity_to_assets_pct": 11.16,
+        "tce_to_ta_pct": 9.58,
+        "rotce_pct": 19.24
+      }
+    },
+    {
+      "cert": "18714",
+      "name": "FIRSTBANK",
+      "is_target": false,
+      "period": "20260331",
+      "values": {
+        "assets_$000": 29362572.0,
+        "net_loans_$000": 15242008.0,
+        "deposits_$000": 23172384.0,
+        "equity_$000": 4556491.0,
+        "branches": 95.0,
+        "employees": 2443.0,
+        "asset_growth_yoy_pct": 8.31,
+        "loan_growth_yoy_pct": -3.13,
+        "deposit_growth_yoy_pct": -2.79,
+        "net_income_ytd_$000": 55001.0,
+        "roa_pct": 0.79,
+        "roa_pretax_pct": 0.97,
+        "roe_pct": 6.86,
+        "nim_pct": 3.85,
+        "earning_asset_yield_pct": 5.24,
+        "cost_of_funds_pct": 1.4,
+        "loan_yield_pct_approx": 6.14,
+        "deposit_cost_pct_approx": 2.25,
+        "efficiency_pct": 63.99,
+        "ppnr_to_assets_pct": 0.87,
+        "nie_to_assets_pct": 2.95,
+        "nir_$000": 26594.0,
+        "nir_to_total_revenue_pct": 9.94,
+        "nir_to_assets_pct": 0.38,
+        "loans_to_deposits_pct": 65.78,
+        "loans_to_assets_pct": 51.91,
+        "securities_to_assets_pct": 20.18,
+        "uninsured_deposits_pct": 30.5,
+        "commercial_loan_pct": 2.74,
+        "cre_loan_pct": 42.57,
+        "cre_to_capital_pct": 144.65,
+        "mortgage_loan_pct": 48.39,
+        "deposits_per_branch_$000": 243919.83,
+        "assets_per_employee_$000": 12019.06,
+        "npa_to_assets_pct": 0.38,
+        "nco_to_loans_pct": 0.72,
+        "allowance_to_loans_pct": 1.56,
+        "cet1_pct": 11.15,
+        "tier1_rbc_pct": 11.15,
+        "total_rbc_pct": 11.37,
+        "leverage_pct": 6.49,
+        "equity_to_assets_pct": 15.52,
+        "tce_to_ta_pct": 5.69,
+        "rotce_pct": 14.05
+      }
+    },
+    {
+      "cert": "58979",
+      "name": "BANKUNITED NATIONAL ASSN",
+      "is_target": false,
+      "period": "20260331",
+      "values": {
+        "assets_$000": 35341660.0,
+        "net_loans_$000": 23962816.0,
+        "deposits_$000": 29564537.0,
+        "equity_$000": 3191890.0,
+        "branches": 56.0,
+        "employees": 1801.0,
+        "asset_growth_yoy_pct": 1.52,
+        "loan_growth_yoy_pct": 0.76,
+        "deposit_growth_yoy_pct": 3.66,
+        "net_income_ytd_$000": 73425.0,
+        "roa_pct": 0.83,
+        "roa_pretax_pct": 1.09,
+        "roe_pct": 9.24,
+        "nim_pct": 3.01,
+        "earning_asset_yield_pct": 5.02,
+        "cost_of_funds_pct": 2.01,
+        "loan_yield_pct_approx": 5.13,
+        "deposit_cost_pct_approx": 3.31,
+        "efficiency_pct": 56.96,
+        "ppnr_to_assets_pct": 1.34,
+        "nie_to_assets_pct": 1.77,
+        "nir_$000": 19133.0,
+        "nir_to_total_revenue_pct": 7.01,
+        "nir_to_assets_pct": 0.22,
+        "loans_to_deposits_pct": 81.05,
+        "loans_to_assets_pct": 67.8,
+        "securities_to_assets_pct": 26.88,
+        "uninsured_deposits_pct": 52.92,
+        "commercial_loan_pct": 19.76,
+        "cre_loan_pct": 35.47,
+        "cre_to_capital_pct": 268.6,
+        "mortgage_loan_pct": 28.45,
+        "deposits_per_branch_$000": 527938.16,
+        "assets_per_employee_$000": 19623.35,
+        "npa_to_assets_pct": 1.35,
+        "nco_to_loans_pct": 1.95,
+        "allowance_to_loans_pct": 0.86,
+        "cet1_pct": 12.89,
+        "tier1_rbc_pct": 12.89,
+        "total_rbc_pct": 13.73,
+        "leverage_pct": 9.41,
+        "equity_to_assets_pct": 9.03,
+        "tce_to_ta_pct": 8.83,
+        "rotce_pct": 9.42
+      }
+    }
+  ],
+  "target_trend": {
+    "roa_pct": [
+      {
+        "period": "20240630",
+        "value": 0.27
+      },
+      {
+        "period": "20240930",
+        "value": 0.26
+      },
+      {
+        "period": "20241231",
+        "value": 0.2
+      },
+      {
+        "period": "20250331",
+        "value": 0.31
+      },
+      {
+        "period": "20250630",
+        "value": 0.38
+      },
+      {
+        "period": "20250930",
+        "value": 0.45
+      },
+      {
+        "period": "20251231",
+        "value": 0.49
+      },
+      {
+        "period": "20260331",
+        "value": 0.54
+      }
+    ],
+    "roe_pct": [
+      {
+        "period": "20240630",
+        "value": 3.84
+      },
+      {
+        "period": "20240930",
+        "value": 3.54
+      },
+      {
+        "period": "20241231",
+        "value": 2.73
+      },
+      {
+        "period": "20250331",
+        "value": 4.15
+      },
+      {
+        "period": "20250630",
+        "value": 5.05
+      },
+      {
+        "period": "20250930",
+        "value": 5.85
+      },
+      {
+        "period": "20251231",
+        "value": 6.24
+      },
+      {
+        "period": "20260331",
+        "value": 6.58
+      }
+    ],
+    "rotce_pct": [
+      {
+        "period": "20240630",
+        "value": 7.66
+      },
+      {
+        "period": "20240930",
+        "value": 7.2
+      },
+      {
+        "period": "20241231",
+        "value": 5.25
+      },
+      {
+        "period": "20250331",
+        "value": 7.37
+      },
+      {
+        "period": "20250630",
+        "value": 8.89
+      },
+      {
+        "period": "20250930",
+        "value": 9.42
+      },
+      {
+        "period": "20251231",
+        "value": 10.43
+      },
+      {
+        "period": "20260331",
+        "value": 11.39
+      }
+    ],
+    "nim_pct": [
+      {
+        "period": "20240630",
+        "value": 3.53
+      },
+      {
+        "period": "20240930",
+        "value": 3.58
+      },
+      {
+        "period": "20241231",
+        "value": 3.62
+      },
+      {
+        "period": "20250331",
+        "value": 3.76
+      },
+      {
+        "period": "20250630",
+        "value": 3.85
+      },
+      {
+        "period": "20250930",
+        "value": 3.93
+      },
+      {
+        "period": "20251231",
+        "value": 3.97
+      },
+      {
+        "period": "20260331",
+        "value": 4.0
+      }
+    ],
+    "efficiency_pct": [
+      {
+        "period": "20240630",
+        "value": 87.01
+      },
+      {
+        "period": "20240930",
+        "value": 87.28
+      },
+      {
+        "period": "20241231",
+        "value": 88.35
+      },
+      {
+        "period": "20250331",
+        "value": 86.08
+      },
+      {
+        "period": "20250630",
+        "value": 84.97
+      },
+      {
+        "period": "20250930",
+        "value": 84.01
+      },
+      {
+        "period": "20251231",
+        "value": 83.77
+      },
+      {
+        "period": "20260331",
+        "value": 83.24
+      }
+    ],
+    "cost_of_funds_pct": [
+      {
+        "period": "20240630",
+        "value": 1.71
+      },
+      {
+        "period": "20240930",
+        "value": 1.71
+      },
+      {
+        "period": "20241231",
+        "value": 1.7
+      },
+      {
+        "period": "20250331",
+        "value": 1.55
+      },
+      {
+        "period": "20250630",
+        "value": 1.53
+      },
+      {
+        "period": "20250930",
+        "value": 1.52
+      },
+      {
+        "period": "20251231",
+        "value": 1.49
+      },
+      {
+        "period": "20260331",
+        "value": 1.29
+      }
+    ],
+    "nir_to_total_revenue_pct": [
+      {
+        "period": "20240630",
+        "value": 39.34
+      },
+      {
+        "period": "20240930",
+        "value": 38.35
+      },
+      {
+        "period": "20241231",
+        "value": 38.63
+      },
+      {
+        "period": "20250331",
+        "value": 34.54
+      },
+      {
+        "period": "20250630",
+        "value": 34.89
+      },
+      {
+        "period": "20250930",
+        "value": 35.1
+      },
+      {
+        "period": "20251231",
+        "value": 35.4
+      },
+      {
+        "period": "20260331",
+        "value": 34.1
+      }
+    ],
+    "cet1_pct": [
+      {
+        "period": "20240630",
+        "value": 11.39
+      },
+      {
+        "period": "20240930",
+        "value": 11.31
+      },
+      {
+        "period": "20241231",
+        "value": 11.21
+      },
+      {
+        "period": "20250331",
+        "value": 11.23
+      },
+      {
+        "period": "20250630",
+        "value": 11.23
+      },
+      {
+        "period": "20250930",
+        "value": 11.31
+      },
+      {
+        "period": "20251231",
+        "value": 11.41
+      },
+      {
+        "period": "20260331",
+        "value": 11.54
+      }
+    ],
+    "tce_to_ta_pct": [
+      {
+        "period": "20240630",
+        "value": 4.17
+      },
+      {
+        "period": "20240930",
+        "value": 4.82
+      },
+      {
+        "period": "20241231",
+        "value": 4.31
+      },
+      {
+        "period": "20250331",
+        "value": 4.64
+      },
+      {
+        "period": "20250630",
+        "value": 4.82
+      },
+      {
+        "period": "20250930",
+        "value": 5.15
+      },
+      {
+        "period": "20251231",
+        "value": 5.34
+      },
+      {
+        "period": "20260331",
+        "value": 5.31
+      }
+    ],
+    "npa_to_assets_pct": [
+      {
+        "period": "20240630",
+        "value": 0.53
+      },
+      {
+        "period": "20240930",
+        "value": 0.54
+      },
+      {
+        "period": "20241231",
+        "value": 0.58
+      },
+      {
+        "period": "20250331",
+        "value": 0.58
+      },
+      {
+        "period": "20250630",
+        "value": 0.65
+      },
+      {
+        "period": "20250930",
+        "value": 0.65
+      },
+      {
+        "period": "20251231",
+        "value": 0.63
+      },
+      {
+        "period": "20260331",
+        "value": 0.67
+      }
+    ],
+    "nco_to_loans_pct": [
+      {
+        "period": "20240630",
+        "value": 0.74
+      },
+      {
+        "period": "20240930",
+        "value": 0.76
+      },
+      {
+        "period": "20241231",
+        "value": 0.81
+      },
+      {
+        "period": "20250331",
+        "value": 0.81
+      },
+      {
+        "period": "20250630",
+        "value": 0.87
+      },
+      {
+        "period": "20250930",
+        "value": 0.83
+      },
+      {
+        "period": "20251231",
+        "value": 0.82
+      },
+      {
+        "period": "20260331",
+        "value": 0.9
+      }
+    ],
+    "loan_growth_yoy_pct": [
+      {
+        "period": "20240630",
+        "value": 5.18
+      },
+      {
+        "period": "20240930",
+        "value": 4.89
+      },
+      {
+        "period": "20241231",
+        "value": 5.02
+      },
+      {
+        "period": "20250331",
+        "value": 8.93
+      },
+      {
+        "period": "20250630",
+        "value": 8.73
+      },
+      {
+        "period": "20250930",
+        "value": 8.18
+      },
+      {
+        "period": "20251231",
+        "value": 8.12
+      },
+      {
+        "period": "20260331",
+        "value": 6.55
+      }
+    ]
+  }
+}

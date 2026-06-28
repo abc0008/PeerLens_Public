@@ -1,0 +1,170 @@
+{
+  "target": {
+    "cert": "8728",
+    "name": "Arvest Bank",
+    "state": "AR",
+    "fed_district": "08",
+    "fed_district_name": null,
+    "assets_$000": 28023532.0,
+    "specialization": "Commercial Lending Specialization",
+    "charter_class": "SM",
+    "holdco_rssd": "1095674",
+    "holdco_name": "ARVEST BANK GROUP INC"
+  },
+  "requested_count": 11,
+  "peers": [
+    {
+      "cert": "12437",
+      "name": "Renasant Bank",
+      "state": "MS",
+      "fed_district": "08",
+      "assets_$000": 27090994.0,
+      "deposits_$000": 22324890.0,
+      "branches": 274,
+      "specialization": "Commercial Lending Specialization",
+      "proximity_score": 0.0338,
+      "forced_by_user": false,
+      "selection_reason": "in-region commercial lending specialization peer, 0.97x assets"
+    },
+    {
+      "cert": "3890",
+      "name": "Simmons Bank",
+      "state": "AR",
+      "fed_district": "08",
+      "assets_$000": 24649062.0,
+      "deposits_$000": 20406548.0,
+      "branches": 231,
+      "specialization": "Commercial Lending Specialization",
+      "proximity_score": 0.1283,
+      "forced_by_user": false,
+      "selection_reason": "in-region commercial lending specialization peer, 0.88x assets"
+    },
+    {
+      "cert": "11241",
+      "name": "Centennial Bank",
+      "state": "AR",
+      "fed_district": "08",
+      "assets_$000": 23028965.0,
+      "deposits_$000": 18173254.0,
+      "branches": 234,
+      "specialization": "Commercial Lending Specialization",
+      "proximity_score": 0.1963,
+      "forced_by_user": false,
+      "selection_reason": "in-region commercial lending specialization peer, 0.82x assets"
+    },
+    {
+      "cert": "20504",
+      "name": "Ameris Bank",
+      "state": "GA",
+      "fed_district": "06",
+      "assets_$000": 28021961.0,
+      "deposits_$000": 22689088.0,
+      "branches": 178,
+      "specialization": "Commercial Lending Specialization",
+      "proximity_score": 0.2501,
+      "forced_by_user": false,
+      "selection_reason": "GA (other district) commercial lending specialization peer, 1.00x assets"
+    },
+    {
+      "cert": "20234",
+      "name": "City National Bank of Florida",
+      "state": "FL",
+      "fed_district": "06",
+      "assets_$000": 28626294.0,
+      "deposits_$000": 22071798.0,
+      "branches": 31,
+      "specialization": "Commercial Lending Specialization",
+      "proximity_score": 0.2713,
+      "forced_by_user": false,
+      "selection_reason": "FL (other district) commercial lending specialization peer, 1.02x assets"
+    },
+    {
+      "cert": "12633",
+      "name": "The Central Trust Bank",
+      "state": "MO",
+      "fed_district": "08",
+      "assets_$000": 20473249.0,
+      "deposits_$000": 16412033.0,
+      "branches": 174,
+      "specialization": "Commercial Lending Specialization",
+      "proximity_score": 0.3139,
+      "forced_by_user": false,
+      "selection_reason": "in-region commercial lending specialization peer, 0.73x assets"
+    },
+    {
+      "cert": "110",
+      "name": "Bank OZK",
+      "state": "AR",
+      "fed_district": "08",
+      "assets_$000": 41663976.0,
+      "deposits_$000": 33764925.0,
+      "branches": 276,
+      "specialization": "Commercial Lending Specialization",
+      "proximity_score": 0.3966,
+      "forced_by_user": false,
+      "selection_reason": "in-region commercial lending specialization peer, 1.49x assets"
+    },
+    {
+      "cert": "34383",
+      "name": "Texas Capital Bank",
+      "state": "TX",
+      "fed_district": "11",
+      "assets_$000": 33205747.0,
+      "deposits_$000": 29118492.0,
+      "branches": 10,
+      "specialization": "Commercial Lending Specialization",
+      "proximity_score": 0.4197,
+      "forced_by_user": false,
+      "selection_reason": "TX (DALLAS) commercial lending specialization peer, 1.18x assets"
+    },
+    {
+      "cert": "5452",
+      "name": "First National Bank of Omaha",
+      "state": "NE",
+      "fed_district": "10",
+      "assets_$000": 34725218.0,
+      "deposits_$000": 28560248.0,
+      "branches": 141,
+      "specialization": "Commercial Lending Specialization",
+      "proximity_score": 0.4644,
+      "forced_by_user": false,
+      "selection_reason": "NE (KANSAS CITY) commercial lending specialization peer, 1.24x assets"
+    },
+    {
+      "cert": "18714",
+      "name": "FirstBank",
+      "state": "CO",
+      "fed_district": "10",
+      "assets_$000": 29362572.0,
+      "deposits_$000": 23172384.0,
+      "branches": 95,
+      "specialization": "All Other Over 1 Billion",
+      "proximity_score": 0.4717,
+      "forced_by_user": false,
+      "selection_reason": "CO (KANSAS CITY) all other over 1 billion peer, 1.05x assets"
+    },
+    {
+      "cert": "58979",
+      "name": "BankUnited, National Association",
+      "state": "FL",
+      "fed_district": "06",
+      "assets_$000": 35341660.0,
+      "deposits_$000": 29564537.0,
+      "branches": 56,
+      "specialization": "Commercial Lending Specialization",
+      "proximity_score": 0.482,
+      "forced_by_user": false,
+      "selection_reason": "FL (other district) commercial lending specialization peer, 1.26x assets"
+    }
+  ],
+  "dropped_outliers": [
+    {
+      "cert": "33497",
+      "name": "Charles Schwab Premier Bank, SSB",
+      "state": "TX",
+      "assets_$000": 27441000.0,
+      "specialization": "All Other Over 1 Billion",
+      "dropped_reason": "loans_to_deposits_implausibly_low, near_zero_uninsured_sweep_profile"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "headline": "Arvest sits at peer-median scale (~$28.0B) but at the bottom of the peer set on returns — ROA 0.54% and ROE 6.58% are both 0th percentile — despite cheaper-than-everyone funding. The gap is not revenue; it is expense efficiency.",
+  "findings": [
+    {
+      "claim": "Profitability lags the entire peer set even though the revenue engine is above median.",
+      "figures": ["ROA 0.54% (0th pct)", "ROE 6.58% (0th pct)", "ROTCE 11.39% (18th pct)", "NIM 4.00% (73rd pct)", "cost of funds 1.29% (0th pct, cheapest)"],
+      "mechanism": "Net interest margin (73rd) and the cheapest funding in the group (cost of funds 0th, i.e. lowest) should produce top-quartile returns. They don't, which isolates the problem to the cost side rather than spread or funding."
+    },
+    {
+      "claim": "The drag is a structurally heavy expense base, not a one-off.",
+      "figures": ["efficiency ratio 83.24% (100th pct, worst)", "NIE/assets 4.60% (100th pct, worst)", "PPNR/assets 0.93% (9th pct)"],
+      "mechanism": "Efficiency and noninterest expense per asset are the highest in the peer set by a wide margin (peer median efficiency 47.6%). Pre-provision earnings power (PPNR/assets) collapses to the 9th percentile as a direct result — every dollar of strong margin is consumed before it reaches the bottom line."
+    },
+    {
+      "claim": "The cost structure is a people- and distribution-heavy, mortgage-tilted operating model.",
+      "figures": ["headcount 6,081 (100th pct)", "assets per employee $4.6M (0th pct, lowest)", "1-4 family mortgage 32.99% of loans (91st pct)", "NIR/revenue 34.1% (100th pct)"],
+      "mechanism": "Arvest carries the most employees and the least assets per employee in the set — half the productivity of the peer median ($10.6M). A mortgage- and fee-tilted model (fee income is 34% of revenue vs an 14% peer median) explains both the headcount and the expense intensity: it buys high noninterest income but at an efficiency cost that swamps it."
+    },
+    {
+      "claim": "Capital is the thinnest in the group on a tangible basis.",
+      "figures": ["TCE/TA 5.31% (0th pct)", "equity/assets 8.27% (0th pct)", "CET1 11.54% (18th pct)", "leverage 9.08% (18th pct)"],
+      "mechanism": "Tangible common equity to tangible assets is the lowest in the peer set (median 9.76%) and risk-based capital sits in the bottom quintile. With returns too weak to retain capital quickly, the capital build relies on external sources rather than earnings."
+    }
+  ],
+  "watch_items": [
+    {
+      "label": "Capital thinness",
+      "figures": ["TCE/TA 5.31% (0th pct)", "CET1 11.54% (18th pct)"],
+      "rationale": "Lowest tangible capital in the set paired with bottom-percentile earnings leaves the least cushion to absorb a shock or fund growth internally."
+    },
+    {
+      "label": "CRE concentration vs capital",
+      "figures": ["CRE/total RBC 313.49% (73rd pct)", "CRE loans 36.62% of gross"],
+      "rationale": "CRE is above three times risk-based capital — past the 300% supervisory attention threshold — even though CRE share of loans is below the peer median, because the capital denominator is small."
+    },
+    {
+      "label": "Earnings-driven valuation risk",
+      "figures": ["net income YTD $37.9M vs peer median $93.9M", "pre-tax ROA 0.72% (0th pct)"],
+      "rationale": "Net income is well under half the peer median on comparable scale; without efficiency repair the return gap compounds against capital accretion."
+    }
+  ],
+  "caveats": [
+    "As-of period is the latest available FDIC quarter (2026-03-31); YTD income items are annualized by quarter.",
+    "Loan yield and deposit cost are approximate (derived, not FDIC-computed) and labeled as such.",
+    "All figures are bank-level (FDIC Call Report), not holding-company consolidated.",
+    "CET1 dispersion across the set is moderate; AOCI treatment can shift comparability for banks near Category III/IV thresholds.",
+    "Illustrative takeaways generated from the live peer comparison; regenerate with a configured API key for the model-authored version."
+  ],
+  "chart_specs": [
+    { "type": "quadrant_scatter", "x_metric": "efficiency_pct", "y_metric": "rotce_pct", "highlight_target": true },
+    { "type": "percentile_strip", "x_metric": "efficiency_pct", "highlight_target": true },
+    { "type": "capital_quality_grouped", "x_metric": "cet1_pct", "highlight_target": true },
+    { "type": "distribution_box", "x_metric": "nie_to_assets_pct", "highlight_target": true },
+    { "type": "trend_small_multiple", "x_metric": "roa_pct", "highlight_target": true }
+  ]
+}
