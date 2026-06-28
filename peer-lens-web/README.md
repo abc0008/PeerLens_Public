@@ -100,3 +100,5 @@ it automatically.
   The spec's advisor-tool wiring (Sonnet executor + Opus advisor) is preserved
   behind `PEERLENS_USE_ADVISOR=1`, with graceful fallback.
 - No `localStorage`/`sessionStorage`; all state lives in React.
+
+> Deploys automatically on push to main via Vercel git integration (root directory peer-lens-web).

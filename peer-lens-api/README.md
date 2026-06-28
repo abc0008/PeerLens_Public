@@ -63,3 +63,5 @@ curl -s localhost:8000/comparison -H 'content-type: application/json' \
 # D: synthesize (pass target + stats from C)
 # -> returns AnalyticalTakeaways JSON
 ```
+
+> Deploys automatically on push to main via Vercel git integration (root directory peer-lens-api).
